@@ -31,8 +31,8 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "argon2": "^0.45.1",
-    "pg": "^8.23.0"
+    "argon2": "^0.45.3",
+    "pg": "^8.23.1"
   },
   "devDependencies": {
     "pg-mem": "^3.0.14"
