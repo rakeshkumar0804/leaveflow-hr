@@ -17,7 +17,8 @@
     "test:phase5b": "node test_production_phase5b.cjs",
     "verify": "node test_production_phase5b.cjs",
     "screenshots:phase5b": "node scripts/capture_phase5b_screenshots.cjs",
-    "reset-db": "node backend/server.cjs --reset-db"
+    "reset-db": "node backend/server.cjs --reset-db",
+    "test:unit": "node test_unit_helpers.cjs"
   },
   "keywords": [
     "leave-management",
